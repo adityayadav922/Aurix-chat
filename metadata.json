@@ -1,0 +1,6 @@
+{
+  "name": "AURIX Chat",
+  "description": "Worldwide communication platform with real-time messaging, 195-country discovery and public chat rooms, Notes, voice and video calls, and instant multilingual translation.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
